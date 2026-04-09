@@ -1,0 +1,51 @@
+#cadastro{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transform: translateY(50%);
+}
+
+.campo {
+    margin-bottom: 1rem;
+}
+
+.erro {
+    color: red;
+    font-size: 0.9rem;
+    display: block;
+    margin-top: 0.25rem;
+}
+
+.campo.invadido input {
+    border: 2px solid red;
+}
+
+.campo.valido input {
+    border: 2px solid green;
+}
+
+input:focus{
+    border: 2px solid rgb(19, 66, 197);
+    outline: 0;
+}
+
+.forca-senha {
+    width: 100%;
+    height: 6px;
+    background-color: #e0e0e0;
+    border-radius: 3px;
+    margin-top: 0.5rem;
+    overflow: hidden;
+}
+
+.barra-forca {
+    height: 100%;
+    width: 0%;
+    transition: all 0.3s ease;
+}
+
+.barra-forca.fraca { background-color: #e74c3c; width: 25%;}
+.barra-forca.media { background-color: #f39c12; width: 50%;}
+.barra-forca.boa { background-color: #27ae60; width: 75%;}
+.barra-forca.forte { background-color: #16a085; width: 100%;}
+

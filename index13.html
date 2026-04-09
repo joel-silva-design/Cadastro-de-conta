@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./styles13.css">
+    <title>Document</title>
+</head>
+<body>
+    <form id="cadastro" novalidate>
+        <h2>Crie sua Conta</h2>
+
+        <div class="campo">
+            <label for="nome">Digite seu Nome</label>
+            <input type="text" id="nome" name="nome" required>
+            <span class="erro" id="erro-nome"></span>
+        </div>
+
+        <div class="campo">
+            <label for="email">Digite seu Email</label>
+            <input type="email" name="email" id="email" required>
+            <span class="erro" id="erro-email"></span>
+        </div>
+
+        <div class="campo">
+            <label for="senha">Crie uma Senha</label>
+            <input type="password" name="senha" id="senha" required>
+            <div class="forca-senha">
+                <div class="barra=forca" id="barra-forca"></div>
+            </div>
+            <div>
+            <p id="info-senha">Aguardando Senha...</p>
+            </div>
+        </div>
+
+        <div class="campo">
+            <label for="senha2">Repita sua senha</label>
+            <input type="password" name="senha2" id="senha2" required>
+            <div id="senhas-diferenes"></div>
+        </div>
+
+        <button id="cria-conta" type="submit">Enviar</button>
+    </form>
+</body>
+<script src="./script13.js"></script>
+</html>
