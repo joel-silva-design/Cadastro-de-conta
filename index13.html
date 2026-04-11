@@ -4,43 +4,44 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="./styles13.css">
-    <title>Document</title>
+    <title>Cadastrar Usuário</title>
 </head>
 <body>
     <form id="cadastro" novalidate>
         <h2>Crie sua Conta</h2>
 
         <div class="campo">
-            <label for="nome">Digite seu Nome</label>
-            <input type="text" id="nome" name="nome" required>
-            <span class="erro" id="erro-nome"></span>
+            <label for="nome">Nome Completo</label>
+            <input type="text" id="nome" name="nome" required placeholder="Digite seu Nome">
+            <small class="erro" id="erro-nome"></small>
         </div>
 
         <div class="campo">
             <label for="email">Digite seu Email</label>
-            <input type="email" name="email" id="email" required>
-            <span class="erro" id="erro-email"></span>
+            <input type="email" name="email" id="email" required placeholder="seuemail@gmail.com">
+            <small class="erro" id="erro-email"></small>
         </div>
 
         <div class="campo">
             <label for="senha">Crie uma Senha</label>
-            <input type="password" name="senha" id="senha" required>
+            <input type="password" name="senha" id="senha" required placeholder="Mìnimo de 8 Caracteres">
+            <small class="erro" id="erro-senha"></small>
             <div class="forca-senha">
-                <div class="barra=forca" id="barra-forca"></div>
+                <div class="barra-forca" id="barra-forca"></div>
             </div>
-            <div>
-            <p id="info-senha">Aguardando Senha...</p>
-            </div>
+            <small id="info-senha"></small>
         </div>
 
-        <div class="campo">
-            <label for="senha2">Repita sua senha</label>
-            <input type="password" name="senha2" id="senha2" required>
-            <div id="senhas-diferenes"></div>
-        </div>
+        <button class="criar-conta" type="submit">Cadastrar</button>
 
-        <button id="cria-conta" type="submit">Enviar</button>
+        <p class="mensagem-sucesso" id="msg-sucesso"></p>
     </form>
+
+    <div class="caixa-lista">
+        <h3>Usuários Cadastrados</h3>
+        <ul id="lista-usuarios"></ul>
+    </div>
+    
 </body>
 <script src="./script13.js"></script>
 </html>
